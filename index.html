@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Message for Maseera</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial, sans-serif;
+      background-color: #fce4ec;
+    }
+    .hidden { display: none; }
+    button {
+      padding: 10px 20px;
+      margin: 20px;
+      font-size: 18px;
+      cursor: pointer;
+    }
+    .gift-box {
+      width: 150px;
+      height: 150px;
+      background: pink;
+      margin: 20px auto;
+      border: 3px solid #d81b60;
+      border-radius: 10px;
+      position: relative;
+    }
+    .butterfly {
+      font-size: 40px;
+      position: absolute;
+      animation: fly 5s infinite;
+    }
+    @keyframes fly {
+      0% { transform: translate(0,0); }
+      50% { transform: translate(100px,-100px); }
+      100% { transform: translate(0,0); }
+    }
+    .flowers {
+      font-size: 50px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div id="page1">
+    <h2>Your boyfriend Satvik wants to say something...</h2>
+    <p>Do you want to listen?</p>
+    <button onclick="showGift()">Yes</button>
+    <button>No</button>
+  </div>
+
+  <div id="page2" class="hidden">
+    <div class="gift-box"></div>
+    <button onclick="showButterflies()">Click Me</button>
+  </div>
+
+  <div id="page3" class="hidden">
+    <h2>🦋🦋🦋</h2>
+    <h1>Maseera</h1>
+    <div class="flowers">🌸🌹🌼🌷</div>
+    <h2>Sorry Maseera, I will reply on time 💖</h2>
+  </div>
+
+  <script>
+    function showGift() {
+      document.getElementById("page1").classList.add("hidden");
+      document.getElementById("page2").classList.remove("hidden");
+    }
+    function showButterflies() {
+      document.getElementById("page2").classList.add("hidden");
+      document.getElementById("page3").classList.remove("hidden");
+    }
+  </script>
+</body>
+</html>
